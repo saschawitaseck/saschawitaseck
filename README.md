@@ -8,6 +8,6 @@ Carver is the one platform that runs your whole business, for owner-run business
 - [booked-services-kit](https://github.com/saschawitaseck/booked-services-kit): runnable checks for the whole life of a booked service (hold, deposit, withdrawal, reschedule, no-show) across UCP, ACP, AP2 and MCP
 - [ucp-commitment-terms](https://github.com/saschawitaseck/ucp-commitment-terms): executable checks for booked-service terms (withdrawal deadlines, earliest finality, no-show evidence)
 
-**Working on next:** a small reference MCP server for booking a venue, on fake data.
+- [venue-booking-mcp](https://github.com/saschawitaseck/venue-booking-mcp): a small reference MCP server for booking event venues, with a [hosted demo](https://venue-booking-mcp.sascha-ab7.workers.dev/mcp) on fake data
 
 [meetcarver.com](https://meetcarver.com)
