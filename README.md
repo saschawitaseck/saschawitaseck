@@ -1,4 +1,4 @@
-### Hi, I'm Sascha. I'm building Carver in Berlin.
+### Hi, I'm Sascha. I'm building Carver.
 
 Carver is the one platform that runs your whole business, for owner-run businesses in every trade. Good work should win.
 
