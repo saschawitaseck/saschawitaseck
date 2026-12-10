@@ -1,6 +1,6 @@
 ### Hi, I'm Sascha. I'm building Carver.
 
-Carver is the one platform that runs your whole business, for owner-run businesses in every trade. Good work should win.
+Carver is for owner-run businesses in every trade. Its goal is to be the thing every local business runs on. Good work should win.
 
 **Open source and standards work**
 - [UCP conformance](https://github.com/Universal-Commerce-Protocol/conformance): open PRs [#181](https://github.com/Universal-Commerce-Protocol/conformance/pull/181) (approved by a reviewer) and [#182](https://github.com/Universal-Commerce-Protocol/conformance/pull/182)
