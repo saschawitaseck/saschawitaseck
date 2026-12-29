@@ -1,6 +1,8 @@
 ### Hi, I'm Sascha Witaseck. I'm building [Carver](https://meetcarver.com).
 
-Carver helps local business owners, starting with wedding venues, become bookable by AI agents. The owner keeps the customer relationship, and nothing is confirmed until the owner says yes.
+I'm building one app for the office work behind a local business, starting with US wedding venues. A couple asks about a date, comes for a tour and puts down a deposit. I want the owner to be able to see what was promised at each step and decide what Carver can do in their name.
+
+[Watch a 22-second app preview with fictional payments](https://youtu.be/K1GGQoSZIlI) · [Reproduce our venue research](https://github.com/saschawitaseck/wedding-venue-software-research) · [Check public page availability](https://github.com/saschawitaseck/carver-public-web-checks)
 
 I work in the open on the protocols agents use to discover, hold, and book a service.
 
