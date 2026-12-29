@@ -20,8 +20,8 @@ Approved, not yet merged: [Universal-Commerce-Protocol/conformance #207](https:/
 
 #### Open-source protocol packages
 
-- [booked-services-kit](https://github.com/saschawitaseck/booked-services-kit): runnable checks for the booked-service lifecycle (hold, deposit, withdrawal, reschedule, no-show) across UCP, ACP, AP2, A2A and MCP.
-- [venue-booking-mcp](https://github.com/saschawitaseck/venue-booking-mcp): a small reference MCP server for booking event venues. Fake data, a [hosted demo](https://venue-booking-mcp.sascha-ab7.workers.dev/), and every write stops at pending owner approval.
+- [booked-services-kit](https://github.com/saschawitaseck/booked-services-kit): runnable checks for the booked-service lifecycle (hold, deposit, withdrawal, reschedule, no-show) across UCP, ACP, AP2, A2A and MCP. Install it from [PyPI](https://pypi.org/project/booked-services-kit/) with `pip install booked-services-kit`.
+- [venue-booking-mcp](https://github.com/saschawitaseck/venue-booking-mcp): a small reference MCP server for booking event venues. Fake data, a [hosted demo](https://venue-booking-mcp.sascha-ab7.workers.dev/), and every write stops at pending owner approval. Listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.saschawitaseck%2Fvenue-booking-mcp/versions/0.4.0).
 - [webmcp-local](https://github.com/saschawitaseck/webmcp-local): zero-dependency TypeScript toolkit and CLI. It checks a local business page's JSON-LD, registers [W3C WebMCP](https://github.com/webmachinelearning/webmcp) tools, and writes `/llms.txt`.
 - [ucp-commitment-terms](https://github.com/saschawitaseck/ucp-commitment-terms): executable checks and fixtures for commitment terms in UCP local services, such as withdrawal deadlines and no-show evidence. A personal project, not an official UCP repository.
 
