@@ -33,6 +33,6 @@ Approved, not yet merged: [Universal-Commerce-Protocol/conformance #207](https:/
 - [IETF DAWN use-cases draft #78](https://github.com/danielkinguk/discovery/pull/78): a scenario for delegated booking-agent discovery for a local-service business.
 - [UCP Local Services #922](https://github.com/Universal-Commerce-Protocol/ucp/issues/922#issuecomment-7520826121): venues, holds that last weeks, and deposit schedules.
 
-[Watch a 22-second preview of Carver's payments view, with fictional data](https://youtu.be/K1GGQoSZIlI) · [Reproduce my venue research](https://github.com/saschawitaseck/wedding-venue-software-research) · [See the public page checks](https://github.com/saschawitaseck/carver-public-web-checks)
+[Reproduce my venue research](https://github.com/saschawitaseck/wedding-venue-software-research) · [See the public page checks](https://github.com/saschawitaseck/carver-public-web-checks)
 
 [meetcarver.com](https://meetcarver.com) · [LinkedIn](https://www.linkedin.com/in/saschawitaseck/) · [X](https://x.com/saschawitaseck)
