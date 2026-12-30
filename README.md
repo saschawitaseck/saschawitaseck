@@ -21,9 +21,16 @@ Approved, not yet merged: [Universal-Commerce-Protocol/conformance #207](https:/
 #### Open-source protocol packages
 
 - [booked-services-kit](https://github.com/saschawitaseck/booked-services-kit): runnable checks for the booked-service lifecycle (hold, deposit, withdrawal, reschedule, no-show) across UCP, ACP, AP2, A2A and MCP. Install it from [PyPI](https://pypi.org/project/booked-services-kit/) with `pip install booked-services-kit`.
-- [venue-booking-mcp](https://github.com/saschawitaseck/venue-booking-mcp): a small reference MCP server for booking event venues. Fake data, a [hosted demo](https://venue-booking-mcp.sascha-ab7.workers.dev/), and every write stops at pending owner approval. Listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.saschawitaseck%2Fvenue-booking-mcp/versions/0.4.0).
+- [venue-booking-mcp](https://github.com/saschawitaseck/venue-booking-mcp): a small reference MCP server for booking event venues. Fake data, a [hosted demo](https://venue-booking-mcp.sascha-ab7.workers.dev/), and every write stops at pending owner approval. Listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.saschawitaseck%2Fvenue-booking-mcp/versions/0.5.0).
 - [webmcp-local](https://github.com/saschawitaseck/webmcp-local): zero-dependency TypeScript toolkit and CLI. It checks a local business page's JSON-LD, registers [W3C WebMCP](https://github.com/webmachinelearning/webmcp) tools, and writes `/llms.txt`.
 - [ucp-commitment-terms](https://github.com/saschawitaseck/ucp-commitment-terms): executable checks and fixtures for commitment terms in UCP local services, such as withdrawal deadlines and no-show evidence. A personal project, not an official UCP repository.
+- [ucp-conformance-action](https://github.com/saschawitaseck/ucp-conformance-action): an unofficial GitHub Action that runs the UCP project's own conformance suite against any UCP server URL and fails the job when the server breaks a tested rule.
+
+#### Carver integrations
+
+- [carver-inquiry-form](https://github.com/saschawitaseck/carver-inquiry-form): inquiry forms for WordPress and Wix and an inquiry reader for Gmail, for any local business. The WordPress plugin is submitted to the WordPress.org Plugin Directory and is waiting for review.
+- [carver-integrations](https://github.com/saschawitaseck/carver-integrations): Carver integrations for Microsoft 365 Copilot, QuickBooks Online, Square and HighLevel.
+- [meetcarver-js](https://github.com/saschawitaseck/meetcarver-js): a read-only JavaScript SDK and CLI for Carver's public guides and job fee estimates.
 
 #### Standards
 
@@ -33,6 +40,6 @@ Approved, not yet merged: [Universal-Commerce-Protocol/conformance #207](https:/
 - [IETF DAWN use-cases draft #78](https://github.com/danielkinguk/discovery/pull/78): a scenario for delegated booking-agent discovery for a local-service business.
 - [UCP Local Services #922](https://github.com/Universal-Commerce-Protocol/ucp/issues/922#issuecomment-7520826121): venues, holds that last weeks, and deposit schedules.
 
-[Reproduce my venue research](https://github.com/saschawitaseck/wedding-venue-software-research) · [See the public page checks](https://github.com/saschawitaseck/carver-public-web-checks)
+[Reproduce my research on venue software](https://github.com/saschawitaseck/wedding-venue-software-research) · [See the public page checks](https://github.com/saschawitaseck/carver-public-web-checks)
 
 [meetcarver.com](https://meetcarver.com) · [LinkedIn](https://www.linkedin.com/in/saschawitaseck/) · [X](https://x.com/saschawitaseck)
