@@ -1,6 +1,6 @@
 ### Hi, I'm Sascha Witaseck. I'm building [Carver](https://meetcarver.com).
 
-Carver is the social app I'm building for local business owners: a place where they meet each other, share real progress from their work and run their business. My dream is that local businesses can count on each other, so a few of them can take on a big job together as if they were one company. I'm starting with wedding venues, because every wedding already brings a venue, a caterer and a photographer together. The community is what I'm building toward.
+Carver is the all-in-one platform local businesses run on. I'm building it to be the place every local business runs on in the future, starting with wedding venues. Carver answers customer inquiries with AI drafts the owner approves, tracks bookings, dates and payments, and writes follow-ups. I'm also building a way for local owners to connect and work together, so a few of them can take on a big job as if they were one company. Carver launches in early 2027.
 
 I work in the open on the protocols agents use to discover, hold and book a service.
 
